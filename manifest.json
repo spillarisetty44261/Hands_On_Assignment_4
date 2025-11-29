@@ -1,0 +1,17 @@
+{
+  "name": "Fraud Detection using PyOD AutoEncoder",
+  "author": "Sai Sravani Pillarisetty",
+  "description": "Deep learning AutoEncoder model using PyOD for detecting fraudulent credit card transactions.",
+  "entry_point": "fraud_autoencoder.py",
+  "dataset": "creditcard.csv",
+  "label_column": "Class",
+  "libraries": {
+    "python": "3.10",
+    "pyod": "latest",
+    "tensorflow": "latest",
+    "numpy": "latest",
+    "pandas": "latest",
+    "scikit-learn": "latest",
+    "matplotlib": "latest"
+  }
+}
